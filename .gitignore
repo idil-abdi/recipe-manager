@@ -1,8 +1,30 @@
+# Root Documentation
 HELP.md
-target/
+
+# Build Artifacts (Backend)
+backend/target/
+backend/build/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Frontend (React)
+#frontend/node_modules/
+#frontend/dist/
+#frontend/build/
+#frontend/.env.local
+#frontend/.env.development.local
+#frontend/.env.test.local
+#frontend/.env.production.local
+
+# IDEs and Editors
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
 
 ### STS ###
 .apt_generated
@@ -13,21 +35,13 @@ target/
 .springBeans
 .sts4-cache
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
-.vscode/
+# OS-generated files
+.DS_Store
+Thumbs.db
